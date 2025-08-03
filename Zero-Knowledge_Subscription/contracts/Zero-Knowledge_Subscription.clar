@@ -133,7 +133,6 @@
     (ok true)
   )
 )
-
 ;; Create a new subscription with zero-knowledge commitment
 (define-public (create-subscription 
   (commitment (buff 32))
