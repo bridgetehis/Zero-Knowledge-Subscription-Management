@@ -171,7 +171,6 @@
     (ok { subscription-id: (var-get next-subscription-id), expires-at: expires-at })
   )
 )
-
 ;; Verify zero-knowledge proof of subscription validity
 (define-public (verify-subscription-proof
   (commitment (buff 32))
