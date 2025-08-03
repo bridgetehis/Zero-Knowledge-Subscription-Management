@@ -234,7 +234,6 @@
     (ok { access-granted: true, service-id: service-id })
   )
 )
-
 ;; Add a valid Merkle root (only contract owner)
 (define-public (add-merkle-root (root (buff 32)) (current-time uint))
   (begin
