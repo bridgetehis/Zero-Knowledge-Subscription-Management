@@ -39,7 +39,6 @@
     is-valid: bool
   }
 )
-
 ;; Store subscription tiers and their benefits
 (define-map subscription-tiers
   { tier-id: uint }
