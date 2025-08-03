@@ -211,7 +211,6 @@
     })
   )
 )
-
 ;; Anonymous usage verification (for services to check subscription without revealing identity)
 (define-public (verify-anonymous-access
   (usage-proof (buff 32))
