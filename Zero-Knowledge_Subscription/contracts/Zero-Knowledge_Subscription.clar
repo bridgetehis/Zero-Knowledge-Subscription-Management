@@ -108,7 +108,6 @@
     index: (/ (get index state) u2)
   }
 )
-
 ;; Convert uint to buffer (simplified)
 (define-private (uint-to-buff (value uint))
   (unwrap-panic (to-consensus-buff? value))
