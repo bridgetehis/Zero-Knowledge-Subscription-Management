@@ -75,7 +75,6 @@
 (define-private (update-timestamp (new-timestamp uint))
   (var-set current-timestamp new-timestamp)
 )
-
 ;; Hash function for creating commitments
 (define-private (create-commitment (user principal) (tier uint) (nonce uint))
   (keccak256 (concat 
