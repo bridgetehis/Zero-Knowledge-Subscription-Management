@@ -248,7 +248,6 @@
     (ok true)
   )
 )
-
 ;; Revoke a subscription (emergency function)
 (define-public (revoke-subscription (commitment (buff 32)))
   (begin
